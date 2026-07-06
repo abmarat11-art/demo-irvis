@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Ультразвуковой расходомер газа">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c53a1e"/>
+      <stop offset="1" stop-color="#8f2413"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9edf1"/>
+      <stop offset="0.5" stop-color="#b9c1ca"/>
+      <stop offset="1" stop-color="#8b95a1"/>
+    </linearGradient>
+    <linearGradient id="pipe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a3f45"/>
+      <stop offset="0.5" stop-color="#5a636d"/>
+      <stop offset="1" stop-color="#2b2f34"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2b1f"/>
+      <stop offset="1" stop-color="#0e1712"/>
+    </linearGradient>
+  </defs>
+
+  <!-- flow pipe -->
+  <rect x="20" y="150" width="360" height="60" rx="8" fill="url(#pipe)"/>
+  <!-- left flange -->
+  <rect x="14" y="132" width="26" height="96" rx="6" fill="url(#steel)" stroke="#7a838d"/>
+  <circle cx="27" cy="150" r="4" fill="#6c757d"/>
+  <circle cx="27" cy="210" r="4" fill="#6c757d"/>
+  <!-- right flange -->
+  <rect x="360" y="132" width="26" height="96" rx="6" fill="url(#steel)" stroke="#7a838d"/>
+  <circle cx="373" cy="150" r="4" fill="#6c757d"/>
+  <circle cx="373" cy="210" r="4" fill="#6c757d"/>
+
+  <!-- ultrasonic sensor mounts -->
+  <rect x="120" y="120" width="30" height="34" rx="4" fill="url(#steel)" stroke="#7a838d"/>
+  <rect x="250" y="120" width="30" height="34" rx="4" fill="url(#steel)" stroke="#7a838d"/>
+  <path d="M135 154 L265 205" stroke="#ef7d12" stroke-width="2" stroke-dasharray="5 5" opacity="0.8"/>
+  <path d="M265 154 L135 205" stroke="#ef7d12" stroke-width="2" stroke-dasharray="5 5" opacity="0.8"/>
+
+  <!-- electronics housing -->
+  <rect x="150" y="30" width="140" height="96" rx="10" fill="url(#body)" stroke="#5f1a0d" stroke-width="2"/>
+  <rect x="150" y="30" width="140" height="20" rx="10" fill="#ffffff" opacity="0.08"/>
+  <!-- neck -->
+  <rect x="205" y="120" width="30" height="18" fill="#7a2416"/>
+  <!-- display -->
+  <rect x="166" y="46" width="108" height="46" rx="4" fill="url(#screen)" stroke="#0a120c"/>
+  <text x="220" y="70" font-family="Oswald, sans-serif" font-size="20" fill="#5fe08a" text-anchor="middle" font-weight="700">1250.4</text>
+  <text x="220" y="85" font-family="Inter, sans-serif" font-size="9" fill="#3f9c60" text-anchor="middle">м³/ч</text>
+  <!-- buttons -->
+  <circle cx="180" cy="106" r="5" fill="#ef7d12"/>
+  <circle cx="200" cy="106" r="5" fill="#d9dce0"/>
+  <circle cx="240" cy="106" r="5" fill="#d9dce0"/>
+  <circle cx="260" cy="106" r="5" fill="#d9dce0"/>
+
+  <!-- brand mark -->
+  <text x="220" y="146" font-family="Oswald, sans-serif" font-size="11" letter-spacing="2" fill="#c7d0da" text-anchor="middle" font-weight="600">ИРВИС УЛЬТРА</text>
+</svg>
