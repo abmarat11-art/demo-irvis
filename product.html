@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PAGE_TITLE — ИРВИС</title>
+<title>ИРВИС УЛЬТРА DN150 — ИРВИС</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
     <a href="index.html" class="nav__logo"><span class="logo-mark">И</span>ИРВИС</a>
     <ul class="nav__links">
       <li><a href="index.html">Главная</a></li>
-      <li><a href="products.html">Продукция</a></li>
+      <li><a href="products.html" class="is-active">Продукция</a></li>
       <li><a href="instruction.html">Инструкция</a></li>
       <li><a href="programs.html">Программы</a></li>
       <li><a href="repair.html">Ремонт</a></li>
@@ -27,21 +27,101 @@
     <button class="nav__burger" aria-label="Меню"><span></span><span></span><span></span></button>
   </div>
 </header>
-<section class="section" style="padding:80px 0; min-height:400px; display:grid; place-items:center;">
-  <div class="container" style="text-align:center;">
-    <h1 class="sec-head__title">PAGE_TITLE</h1>
-    <p class="sec-head__kicker" style="margin-top:20px;">Страница находится в разработке</p>
-    <p style="color:var(--text-gray); margin-top:20px;">Возвращайтесь позже для получения полной информации.</p>
-    <a href="index.html" class="btn btn--primary" style="margin-top:30px;">Вернуться на главную</a>
+
+<section class="hero" style="min-height:280px;">
+  <div class="hero__diagonal"></div>
+  <div class="container">
+    <div class="hero__content">
+      <h1 class="hero__title" style="font-size:32px;">ИРВИС УЛЬТРА DN150</h1>
+      <p class="hero__text" style="font-size:13px;">◉ Автономная версия &nbsp;&nbsp; ○ Внешнее питание</p>
+    </div>
+    <div class="hero__media"><img src="figma-assets/af00c4ee3cfb.png" alt="ИРВИС УЛЬТРА DN150"></div>
   </div>
 </section>
+
+<section class="section">
+  <div class="container">
+    <div class="sec-head__kicker">Автономная версия</div>
+    <h2 style="font-size:26px; text-transform:uppercase; font-weight:700; margin-bottom:20px;">ИРВИС УЛЬТРА <span class="accent" style="color:var(--orange);">DN150</span></h2>
+    <p style="font-size:14px; color:var(--text-gray); line-height:1.8; max-width:800px; margin-bottom:32px;">Расходомеры-счётчики управляемые ИРВИС-Ультра предназначены для измерения объёмного расхода при рабочих условиях природного газа, попутного нефтяного газа, воздуха, водорода, гелия, инертных и смешанных газов, абсолютного давления, температуры и вычисленного объёмного (массового) расхода и объёма (массы) газов, приведённых к стандартным условиям по ГОСТ 2939-63, энергосбережения природного газа.</p>
+
+    <div style="display:grid; grid-template-columns: 200px 1fr; gap:32px;">
+      <div>
+        <div style="border-left:3px solid var(--orange); padding-left:12px; font-size:12px; font-weight:700; color:var(--orange); text-transform:uppercase; margin-bottom:14px;">Описание</div>
+        <div style="padding-left:15px; font-size:12px; color:var(--text-gray); margin-bottom:14px;">Метрологические параметры</div>
+        <div style="padding-left:15px; font-size:12px; color:var(--text-gray); margin-bottom:14px;">Сертификаты</div>
+        <div style="padding-left:15px; font-size:12px; color:var(--text-gray); margin-bottom:14px;">Программы</div>
+        <div style="padding-left:15px; font-size:12px; color:var(--text-gray); margin-bottom:14px;">Инструкция</div>
+        <div style="padding-left:15px; font-size:12px; color:var(--text-gray);">Фото</div>
+      </div>
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+          <h4 style="font-size:14px; font-weight:700; text-transform:uppercase;">Метрологические параметры</h4>
+          <a href="#" class="pcard__link">Скачать →</a>
+        </div>
+        <table class="spec-table">
+          <tr><td>Измеряемая среда</td><td>Газ и газовые смеси (природный газ, водород, воздух, попутный нефтяной газ и т.п.)</td></tr>
+          <tr><td>Диапазон измерений объёмного расхода при рабочих условиях</td><td>от 0,02 до 14000 (при типоразмерном ряде)</td></tr>
+          <tr><td>Диапазон измеряемого абсолютного давления</td><td>от 0,05 до 16 МПа</td></tr>
+          <tr><td>Предел допускаемой относительной погрешности при рабочих условиях</td><td>от ±0,5 до ±1%</td></tr>
+          <tr><td>Ресурс, ч</td><td>105 000</td></tr>
+          <tr><td>Межповерочный интервал</td><td>2 года</td></tr>
+          <tr><td>Номинальный диаметр DN, мм</td><td>150</td></tr>
+          <tr><td>Диапазон измеряемой скорости газа, м/с</td><td>от 0,007 до 40</td></tr>
+          <tr><td>Диапазон рабочих температур</td><td>от -40 до +150</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section--dark section" style="padding:56px 0;">
+  <div class="container">
+    <div class="sec-head__kicker">Автономная версия</div>
+    <h2 style="font-size:24px; text-transform:uppercase; font-weight:700; margin-bottom:28px; color:#fff;">Комплектация <span style="color:var(--orange);">ИРВИС УЛЬТРА DN150</span></h2>
+    <div class="feature-grid">
+      <div class="feature-item" style="border-color:var(--orange);"><h5 style="color:#fff;">Первичный преобразователь (ПП), до 4-х ПП</h5><p style="color:rgba(255,255,255,.65);">Исполнение полнопроходное, погружное, врезное</p><a href="#">Смотреть фото →</a></div>
+      <div class="feature-item" style="border-color:var(--orange);"><h5 style="color:#fff;">Блок интерфейсов и питания (БИП), до 4-х каналов подключения ПП</h5><p style="color:rgba(255,255,255,.65);">Исполнение корпусное, бескорпусное</p><a href="#">Смотреть фото →</a></div>
+      <div class="feature-item" style="border-color:var(--orange);"><h5 style="color:#fff;">Устройство бесперебойного питания (УБП-Х х) по заказу</h5><p style="color:rgba(255,255,255,.65);">Исполнение корпусное, бескорпусное</p><a href="#">Смотреть фото →</a></div>
+      <div class="feature-item" style="border-color:var(--orange);"><h5 style="color:#fff;">ИРВИС-извещатель, по заказу</h5><p style="color:rgba(255,255,255,.65);">Оповещение об утрате мощности узла учёта в нештатной ситуации</p><a href="#">Смотреть фото →</a></div>
+      <div class="feature-item" style="border-color:var(--orange);"><h5 style="color:#fff;">Монтажный комплект</h5><p style="color:rgba(255,255,255,.65);">Шпильки, гайки, болты, кольцевые прокладки, ответные фланцы</p><a href="#">Смотреть фото →</a></div>
+      <div class="feature-item" style="border-color:var(--orange);"><h5 style="color:#fff;">Шкаф ИРВИС-КИП, по заказу</h5><p style="color:rgba(255,255,255,.65);">Предназначен для установки вторичной аппаратуры узла учёта</p><a href="#">Смотреть фото →</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 style="font-size:22px; text-transform:uppercase; font-weight:700; margin-bottom:16px;">Монтаж</h2>
+    <p style="font-size:13px; color:var(--text-gray); line-height:1.8; max-width:900px;">Первичный преобразователь расходомера-счётчика газа ИРВИС-Ультра может быть установлен в горизонтальном, вертикальном или наклонном трубопроводе. В связи с тем, что расходомер не задерживает проход трубопровода, требуется организация обводного байпасного канала. Для удобства монтажа и базовой комплектации поставки в монтажный комплект входят прямые участки трубопровода (труба УПП, труба 5DN), фланцы, крепёж и уплотнительные кольца.</p>
+    <div style="margin-top:32px;"><img src="figma-assets/89ad98fd738c.png" alt="Монтажная схема" style="max-width:500px; margin:0 auto; display:block;"></div>
+  </div>
+</section>
+
+<section class="section section--gray">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__kicker">Товары</div>
+      <h2 class="sec-head__title">Ознакомьтесь с другими нашими моделями</h2>
+    </div>
+    <div class="pgrid">
+      <a href="#" class="pcard"><div class="pcard__media"><img src="figma-assets/6c52f440c2e9.png" alt="DN50-G100"></div><div class="pcard__body"><div class="pcard__title">ИРВИС УЛЬТРА DN50-G100</div></div></a>
+      <a href="#" class="pcard"><div class="pcard__media"><img src="figma-assets/3ef9adc91f73.png" alt="DN80"></div><div class="pcard__body"><div class="pcard__title">ИРВИС УЛЬТРА DN80</div></div></a>
+      <a href="#" class="pcard"><div class="pcard__media"><img src="figma-assets/af00c4ee3cfb.png" alt="DN100"></div><div class="pcard__body"><div class="pcard__title">ИРВИС УЛЬТРА DN100</div></div></a>
+      <a href="#" class="pcard"><div class="pcard__media"><img src="figma-assets/663f467a60aa.png" alt="DN200"></div><div class="pcard__body"><div class="pcard__title">ИРВИС УЛЬТРА DN200</div></div></a>
+      <a href="#" class="pcard"><div class="pcard__media"><img src="figma-assets/89ad98fd738c.png" alt="DN300"></div><div class="pcard__body"><div class="pcard__title">ИРВИС УЛЬТРА DN300</div></div></a>
+      <a href="#" class="pcard"><div class="pcard__media"><img src="figma-assets/bda9db63e44c.png" alt="DN400"></div><div class="pcard__body"><div class="pcard__title">ИРВИС УЛЬТРА DN400</div></div></a>
+    </div>
+  </div>
+</section>
+
 <footer class="footer" id="contacts">
   <div class="container">
     <div class="footer__grid">
       <div><div class="footer__logo"><span class="logo-mark">И</span>ИРВИС</div><p>Производство приборов учёта газа.</p></div>
       <div><h4>Продукция</h4><ul><li><a href="products.html">Расходомеры газа</a></li><li><a href="products.html">Насосное оборудование</a></li></ul></div>
       <div><h4>Разделы</h4><ul><li><a href="instruction.html">Инструкция</a></li><li><a href="programs.html">Программы</a></li><li><a href="repair.html">Ремонт</a></li></ul></div>
-      <div class="footer__contacts"><h4>Контакты</h4><p>✆ +7 (800) 555-00-11</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
+      <div class="footer__contacts"><h4>Контакты</h4><p>✆ +998 (99) 888-11-66</p><p>✉ irvis.uzbekistan@gmail.com</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
     </div>
     <div class="footer__bar">© 2026 ИРВИС. Все права защищены.</div>
   </div>

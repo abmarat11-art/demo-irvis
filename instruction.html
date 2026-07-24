@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PAGE_TITLE — ИРВИС</title>
+<title>Инструкции — ИРВИС</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
     <ul class="nav__links">
       <li><a href="index.html">Главная</a></li>
       <li><a href="products.html">Продукция</a></li>
-      <li><a href="instruction.html">Инструкция</a></li>
+      <li><a href="instruction.html" class="is-active">Инструкция</a></li>
       <li><a href="programs.html">Программы</a></li>
       <li><a href="repair.html">Ремонт</a></li>
       <li><a href="service-verification.html">Верификация</a></li>
@@ -27,21 +27,60 @@
     <button class="nav__burger" aria-label="Меню"><span></span><span></span><span></span></button>
   </div>
 </header>
-<section class="section" style="padding:80px 0; min-height:400px; display:grid; place-items:center;">
-  <div class="container" style="text-align:center;">
-    <h1 class="sec-head__title">PAGE_TITLE</h1>
-    <p class="sec-head__kicker" style="margin-top:20px;">Страница находится в разработке</p>
-    <p style="color:var(--text-gray); margin-top:20px;">Возвращайтесь позже для получения полной информации.</p>
-    <a href="index.html" class="btn btn--primary" style="margin-top:30px;">Вернуться на главную</a>
+
+<section class="hero" style="min-height:340px;">
+  <div class="hero__diagonal"></div>
+  <div class="container">
+    <div class="hero__content">
+      <h1 class="hero__title">Инструкции</h1>
+      <p class="hero__text">Все нужные инструкции для эксплуатации и программы вы найдёте здесь.</p>
+    </div>
+    <div class="hero__media"><img src="figma-assets/663f467a60aa.png" alt="Прибор ИРВИС"></div>
   </div>
 </section>
+
+<section class="section" style="padding-top:40px;">
+  <div class="container">
+    <div style="display:flex; gap:24px; align-items:center; flex-wrap:wrap; padding:20px 0; border-top:1px solid var(--gray-medium); border-bottom:1px solid var(--gray-medium); margin-bottom:40px;">
+      <span style="font-weight:700; font-size:13px;">Фильтр:</span>
+      <span class="pcard__tag">Тип документа ▾</span>
+      <span class="pcard__tag">Категория документа ▾</span>
+      <input type="text" placeholder="Введите слово для поиска" style="margin-left:auto; border:none; border-bottom:1px solid var(--gray-medium); padding:8px; font-size:13px; min-width:200px;">
+    </div>
+
+    <div class="content-cols">
+      <div class="content-cols__media"><img src="figma-assets/f0192f6f8c67.png" alt="Работа с документами"></div>
+      <div>
+        <h2 class="content-cols__title">Необходимая <span class="accent">документация</span></h2>
+        <div class="doclist" style="padding:0; background:transparent;">
+          <div style="border-left:3px solid var(--orange); padding-left:20px; margin-bottom:28px;">
+            <h5 style="font-size:14px; font-weight:700; text-transform:uppercase; margin-bottom:8px;">Счётчики ИРВИС: подключение к системам телеметрии</h5>
+            <p style="font-size:13px; color:var(--text-gray); line-height:1.7; margin-bottom:10px;">Текущие значения измеряемых параметров, а также данные из архива параметров и архива событий счётчиков газа ИРВИС могут быть считаны системами телеметрии дистанционно через цифровой интерфейс, который имеется в составе этих приборов всегда.</p>
+            <a href="#" class="pcard__link">Скачать →</a>
+          </div>
+          <div style="border-left:3px solid var(--orange); padding-left:20px; margin-bottom:28px;">
+            <h5 style="font-size:14px; font-weight:700; text-transform:uppercase; margin-bottom:8px;">Подбор расходомера ИРВИС</h5>
+            <p style="font-size:13px; color:var(--text-gray); line-height:1.7; margin-bottom:10px;">Методика подбора типоразмера прибора учёта газа с учётом расхода, давления и диаметра трубопровода на объекте.</p>
+            <a href="#" class="pcard__link">Скачать →</a>
+          </div>
+          <div style="border-left:3px solid var(--orange); padding-left:20px;">
+            <h5 style="font-size:14px; font-weight:700; text-transform:uppercase; margin-bottom:8px;">Комплектация расходомеров ИРВИС</h5>
+            <p style="font-size:13px; color:var(--text-gray); line-height:1.7; margin-bottom:10px;">Состав поставки: первичный преобразователь, блок интерфейса и питания, монтажный комплект по каждому типоразмеру.</p>
+            <a href="#" class="pcard__link">Скачать →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <footer class="footer" id="contacts">
   <div class="container">
     <div class="footer__grid">
       <div><div class="footer__logo"><span class="logo-mark">И</span>ИРВИС</div><p>Производство приборов учёта газа.</p></div>
       <div><h4>Продукция</h4><ul><li><a href="products.html">Расходомеры газа</a></li><li><a href="products.html">Насосное оборудование</a></li></ul></div>
-      <div><h4>Разделы</h4><ul><li><a href="instruction.html">Инструкция</a></li><li><a href="programs.html">Программы</a></li><li><a href="repair.html">Ремонт</a></li></ul></div>
-      <div class="footer__contacts"><h4>Контакты</h4><p>✆ +7 (800) 555-00-11</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
+      <div><h4>Разделы</h4><ul><li><a href="instruction.html">Инструкция</a></li><li><a href="programs.html">Программы</a></li><li><a href="repair.html">Ремонт</a></li><li><a href="about.html">О компании</a></li></ul></div>
+      <div class="footer__contacts"><h4>Контакты</h4><p>✆ +998 (99) 888-11-66</p><p>✉ irvis.uzbekistan@gmail.com</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
     </div>
     <div class="footer__bar">© 2026 ИРВИС. Все права защищены.</div>
   </div>

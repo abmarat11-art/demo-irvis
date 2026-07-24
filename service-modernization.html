@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PAGE_TITLE — ИРВИС</title>
+<title>Модернизация — ИРВИС</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
       <li><a href="instruction.html">Инструкция</a></li>
       <li><a href="programs.html">Программы</a></li>
       <li><a href="repair.html">Ремонт</a></li>
-      <li><a href="service-verification.html">Верификация</a></li>
+      <li><a href="service-modernization.html" class="is-active">Модернизация</a></li>
       <li><a href="about.html">О компании</a></li>
       <li><a href="#contacts">Контакты</a></li>
     </ul>
@@ -27,21 +27,70 @@
     <button class="nav__burger" aria-label="Меню"><span></span><span></span><span></span></button>
   </div>
 </header>
-<section class="section" style="padding:80px 0; min-height:400px; display:grid; place-items:center;">
-  <div class="container" style="text-align:center;">
-    <h1 class="sec-head__title">PAGE_TITLE</h1>
-    <p class="sec-head__kicker" style="margin-top:20px;">Страница находится в разработке</p>
-    <p style="color:var(--text-gray); margin-top:20px;">Возвращайтесь позже для получения полной информации.</p>
-    <a href="index.html" class="btn btn--primary" style="margin-top:30px;">Вернуться на главную</a>
+
+<section class="titleband">
+  <div class="container">
+    <div class="titleband__kicker">Услуги</div>
+    <h1 class="titleband__title">Модернизация <span style="color:var(--orange);">приборов</span></h1>
+    <div class="titleband__text">Обновление электронной части и ПО приборов учёта ИРВИС без замены проточной части — с сохранением градуировки и межповерочного интервала.</div>
+    <ul class="titleband__list">
+      <li>Обновление прошивки БИП и ПП до актуальной версии</li>
+      <li>Добавление интерфейсов передачи данных (RS-232/485, GSM)</li>
+      <li>Замена элементов питания и корпусных элементов</li>
+    </ul>
   </div>
 </section>
+
+<div class="photo-banner"><img src="figma-assets/076ba5d8ff1b.png" alt="Модернизация оборудования"></div>
+
+<section class="section">
+  <div class="container">
+    <div class="content-cols">
+      <div class="content-cols__media"><img src="figma-assets/6c52f440c2e9.png" alt="Электронный блок"></div>
+      <div>
+        <div class="sec-head__kicker">Порядок работы</div>
+        <h2 class="content-cols__title">Как проходит <span class="accent">модернизация</span></h2>
+        <div class="content-cols__text">
+          <p><b>Диагностика.</b> Наши инженеры определяют, какой объём модернизации требуется прибору — от обновления ПО до замены электронного блока.</p>
+          <p><b>Согласование.</b> Формируется техническое задание и смета работ, согласовывается срок выполнения.</p>
+          <p><b>Модернизация.</b> Выполняются работы на сервисном участке с сохранением всех паспортных характеристик прибора.</p>
+          <p><b>Поверка.</b> После модернизации прибор проходит внеочередную поверку и возвращается заказчику со свидетельством.</p>
+          <p>Стандартный срок выполнения — 5–7 рабочих дней в зависимости от объёма работ.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="doclist-section">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__kicker">Документы</div>
+      <h2 class="sec-head__title">Для оформления заявки</h2>
+    </div>
+    <div class="doclist-grid">
+      <div class="doclist">
+        <h4>Документы</h4>
+        <ul>
+          <li>Образец заявки на модернизацию</li>
+          <li>Договор на оказание услуг</li>
+          <li>Перечень доступных модернизаций</li>
+          <li>Адрес доставки</li>
+          <li>Реквизиты для оплаты</li>
+        </ul>
+      </div>
+      <div class="doclist-media"><img src="figma-assets/af00c4ee3cfb.png" alt="Прибор ИРВИС"></div>
+    </div>
+  </div>
+</section>
+
 <footer class="footer" id="contacts">
   <div class="container">
     <div class="footer__grid">
       <div><div class="footer__logo"><span class="logo-mark">И</span>ИРВИС</div><p>Производство приборов учёта газа.</p></div>
       <div><h4>Продукция</h4><ul><li><a href="products.html">Расходомеры газа</a></li><li><a href="products.html">Насосное оборудование</a></li></ul></div>
-      <div><h4>Разделы</h4><ul><li><a href="instruction.html">Инструкция</a></li><li><a href="programs.html">Программы</a></li><li><a href="repair.html">Ремонт</a></li></ul></div>
-      <div class="footer__contacts"><h4>Контакты</h4><p>✆ +7 (800) 555-00-11</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
+      <div><h4>Разделы</h4><ul><li><a href="instruction.html">Инструкция</a></li><li><a href="programs.html">Программы</a></li><li><a href="repair.html">Ремонт</a></li><li><a href="about.html">О компании</a></li></ul></div>
+      <div class="footer__contacts"><h4>Контакты</h4><p>✆ +998 (99) 888-11-66</p><p>✉ irvis.uzbekistan@gmail.com</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
     </div>
     <div class="footer__bar">© 2026 ИРВИС. Все права защищены.</div>
   </div>

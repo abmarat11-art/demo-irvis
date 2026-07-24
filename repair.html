@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PAGE_TITLE — ИРВИС</title>
+<title>Ремонт приборов — ИРВИС</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -18,7 +18,7 @@
       <li><a href="products.html">Продукция</a></li>
       <li><a href="instruction.html">Инструкция</a></li>
       <li><a href="programs.html">Программы</a></li>
-      <li><a href="repair.html">Ремонт</a></li>
+      <li><a href="repair.html" class="is-active">Ремонт</a></li>
       <li><a href="service-verification.html">Верификация</a></li>
       <li><a href="about.html">О компании</a></li>
       <li><a href="#contacts">Контакты</a></li>
@@ -27,21 +27,74 @@
     <button class="nav__burger" aria-label="Меню"><span></span><span></span><span></span></button>
   </div>
 </header>
-<section class="section" style="padding:80px 0; min-height:400px; display:grid; place-items:center;">
-  <div class="container" style="text-align:center;">
-    <h1 class="sec-head__title">PAGE_TITLE</h1>
-    <p class="sec-head__kicker" style="margin-top:20px;">Страница находится в разработке</p>
-    <p style="color:var(--text-gray); margin-top:20px;">Возвращайтесь позже для получения полной информации.</p>
-    <a href="index.html" class="btn btn--primary" style="margin-top:30px;">Вернуться на главную</a>
+
+<section class="titleband">
+  <div class="container">
+    <div class="titleband__kicker">Услуги</div>
+    <h1 class="titleband__title">Ремонт <span style="color:var(--orange);">приборов</span></h1>
+    <div class="titleband__text">На приборы ИРВИС-Ультра действует гарантия:</div>
+    <ul class="titleband__list">
+      <li>12 месяцев со дня ввода в эксплуатацию</li>
+      <li>18 месяцев с даты продажи</li>
+      <li>Постгарантийный ремонт 15 лет — срок эксплуатации приборов ИРВИС</li>
+    </ul>
   </div>
 </section>
+
+<div class="photo-banner"><img src="figma-assets/076ba5d8ff1b.png" alt="Промышленное производство"></div>
+
+<section class="section">
+  <div class="container">
+    <div class="content-cols">
+      <div class="content-cols__media"><img src="figma-assets/663f467a60aa.png" alt="Сервисный участок"></div>
+      <div>
+        <div class="sec-head__kicker">Автономная версия</div>
+        <h2 class="content-cols__title">Порядок <span class="accent">работы</span></h2>
+        <div class="content-cols__text">
+          <p><b>Подробно об услуге.</b> Направьте прибор в следующей комплектации: ПП (первичный преобразователь), БИП (блок интерфейса и питания), паспорт на счётчик. Подробная информация указана ниже в разделе документы, файл «адрес доставки».</p>
+          <p>Ремонт предполагает нарушение целостности пломб, что влечёт за собой внеочередную поверку счётчика.</p>
+          <p>Стандартный срок выполнения работ 5 рабочих дней, ускоренная поверка и ремонт 1 рабочий день за двойной тариф по предварительному согласованию даты проведения работ.</p>
+          <p>Стоимость ремонта определяется по фактически выполненной услуге. Гарантия на выполненные работы составляет три месяца с момента подписания акта выполненных работ.</p>
+          <p>Порядок оплаты: работы мы можем начать без факта оплаты, отгрузка производится после оплаты счёта.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="doclist-section">
+  <div class="container">
+    <div class="sec-head">
+      <div class="sec-head__kicker">Сопутствующие документы</div>
+      <h2 class="sec-head__title">Документы</h2>
+    </div>
+    <div class="doclist-grid">
+      <div class="doclist">
+        <h4>Документы</h4>
+        <ul>
+          <li>Договор поставки</li>
+          <li>Договор на оказание услуг (ремонт, поверка, модернизация)</li>
+          <li>Образец заявки на ремонт и поверку</li>
+          <li>Образец заявки на обновление ПО</li>
+          <li>Образец заявки на обновление дубликатов паспортов</li>
+          <li>Образец заявки для заказа</li>
+          <li>Адрес доставки</li>
+          <li>Образец заявки на диагностику</li>
+          <li>Образец заявки на модернизацию</li>
+        </ul>
+      </div>
+      <div class="doclist-media"><img src="figma-assets/f0192f6f8c67.png" alt="Оформление документов"></div>
+    </div>
+  </div>
+</section>
+
 <footer class="footer" id="contacts">
   <div class="container">
     <div class="footer__grid">
       <div><div class="footer__logo"><span class="logo-mark">И</span>ИРВИС</div><p>Производство приборов учёта газа.</p></div>
       <div><h4>Продукция</h4><ul><li><a href="products.html">Расходомеры газа</a></li><li><a href="products.html">Насосное оборудование</a></li></ul></div>
-      <div><h4>Разделы</h4><ul><li><a href="instruction.html">Инструкция</a></li><li><a href="programs.html">Программы</a></li><li><a href="repair.html">Ремонт</a></li></ul></div>
-      <div class="footer__contacts"><h4>Контакты</h4><p>✆ +7 (800) 555-00-11</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
+      <div><h4>Разделы</h4><ul><li><a href="instruction.html">Инструкция</a></li><li><a href="programs.html">Программы</a></li><li><a href="repair.html">Ремонт</a></li><li><a href="about.html">О компании</a></li></ul></div>
+      <div class="footer__contacts"><h4>Контакты</h4><p>✆ +998 (99) 888-11-66</p><p>✉ irvis.uzbekistan@gmail.com</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
     </div>
     <div class="footer__bar">© 2026 ИРВИС. Все права защищены.</div>
   </div>

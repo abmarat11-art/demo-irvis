@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PAGE_TITLE — ИРВИС</title>
+<title>Техническая консультация — ИРВИС</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@
       <li><a href="instruction.html">Инструкция</a></li>
       <li><a href="programs.html">Программы</a></li>
       <li><a href="repair.html">Ремонт</a></li>
-      <li><a href="service-verification.html">Верификация</a></li>
+      <li><a href="service-consultation.html" class="is-active">Консультация</a></li>
       <li><a href="about.html">О компании</a></li>
       <li><a href="#contacts">Контакты</a></li>
     </ul>
@@ -27,21 +27,57 @@
     <button class="nav__burger" aria-label="Меню"><span></span><span></span><span></span></button>
   </div>
 </header>
-<section class="section" style="padding:80px 0; min-height:400px; display:grid; place-items:center;">
-  <div class="container" style="text-align:center;">
-    <h1 class="sec-head__title">PAGE_TITLE</h1>
-    <p class="sec-head__kicker" style="margin-top:20px;">Страница находится в разработке</p>
-    <p style="color:var(--text-gray); margin-top:20px;">Возвращайтесь позже для получения полной информации.</p>
-    <a href="index.html" class="btn btn--primary" style="margin-top:30px;">Вернуться на главную</a>
+
+<section class="titleband">
+  <div class="container">
+    <div class="titleband__kicker">Услуги</div>
+    <h1 class="titleband__title">Техническая <span style="color:var(--orange);">консультация</span></h1>
+    <div class="titleband__text">Инженеры ИРВИС помогут подобрать оборудование под конкретные условия объекта, рассчитать типоразмер и проконсультируют по монтажу и эксплуатации.</div>
+    <ul class="titleband__list">
+      <li>Подбор типоразмера по расходу и давлению газа</li>
+      <li>Расчёт прямых участков трубопровода перед монтажом</li>
+      <li>Консультации по интеграции с системами телеметрии</li>
+    </ul>
   </div>
 </section>
+
+<div class="photo-banner"><img src="figma-assets/f0192f6f8c67.png" alt="Консультация специалиста"></div>
+
+<section class="section">
+  <div class="container">
+    <div class="content-cols">
+      <div class="content-cols__media"><img src="figma-assets/89ad98fd738c.png" alt="Инженер за консультацией"></div>
+      <div>
+        <div class="sec-head__kicker">Как получить консультацию</div>
+        <h2 class="content-cols__title">Порядок <span class="accent">обращения</span></h2>
+        <div class="content-cols__text">
+          <p><b>Оставьте заявку.</b> Заполните форму на сайте или позвоните по указанному телефону — укажите параметры объекта: тип газа, расход, давление, диаметр трубопровода.</p>
+          <p><b>Расчёт.</b> Инженер подберёт оптимальный типоразмер и комплектацию под ваши условия.</p>
+          <p><b>Коммерческое предложение.</b> В течение рабочего дня вы получите КП с расчётом стоимости и сроков поставки.</p>
+          <p>Консультация бесплатна и не накладывает никаких обязательств по покупке оборудования.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight ctastrip">
+  <div class="container">
+    <div>
+      <h2>Остались вопросы?</h2>
+      <p>Наши инженеры на связи в рабочее время.</p>
+    </div>
+    <a href="#contacts" class="btn btn--primary">Получить консультацию</a>
+  </div>
+</section>
+
 <footer class="footer" id="contacts">
   <div class="container">
     <div class="footer__grid">
       <div><div class="footer__logo"><span class="logo-mark">И</span>ИРВИС</div><p>Производство приборов учёта газа.</p></div>
       <div><h4>Продукция</h4><ul><li><a href="products.html">Расходомеры газа</a></li><li><a href="products.html">Насосное оборудование</a></li></ul></div>
-      <div><h4>Разделы</h4><ul><li><a href="instruction.html">Инструкция</a></li><li><a href="programs.html">Программы</a></li><li><a href="repair.html">Ремонт</a></li></ul></div>
-      <div class="footer__contacts"><h4>Контакты</h4><p>✆ +7 (800) 555-00-11</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
+      <div><h4>Разделы</h4><ul><li><a href="instruction.html">Инструкция</a></li><li><a href="programs.html">Программы</a></li><li><a href="repair.html">Ремонт</a></li><li><a href="about.html">О компании</a></li></ul></div>
+      <div class="footer__contacts"><h4>Контакты</h4><p>✆ +998 (99) 888-11-66</p><p>✉ irvis.uzbekistan@gmail.com</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
     </div>
     <div class="footer__bar">© 2026 ИРВИС. Все права защищены.</div>
   </div>
