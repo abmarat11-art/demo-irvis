@@ -3,15 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Программы и ПО — ИРВИС</title>
-<meta name="description" content="Программное обеспечение ИРВИС: приложения для настройки, считывания архивов и конфигурирования расходомеров газа.">
+<title>PAGE_TITLE — ИРВИС</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
 <header class="header">
   <div class="container nav">
     <a href="index.html" class="nav__logo"><span class="logo-mark">И</span>ИРВИС</a>
@@ -19,63 +17,35 @@
       <li><a href="index.html">Главная</a></li>
       <li><a href="products.html">Продукция</a></li>
       <li><a href="instruction.html">Инструкция</a></li>
-      <li><a href="programs.html" class="is-active">Программы</a></li>
+      <li><a href="programs.html">Программы</a></li>
       <li><a href="repair.html">Ремонт</a></li>
+      <li><a href="service-verification.html">Верификация</a></li>
+      <li><a href="about.html">О компании</a></li>
       <li><a href="#contacts">Контакты</a></li>
     </ul>
     <a href="#contacts" class="nav__cta">Запросить КП</a>
     <button class="nav__burger" aria-label="Меню"><span></span><span></span><span></span></button>
   </div>
 </header>
-
-<div class="crumb"><div class="container"><a href="index.html">Главная</a><span class="sep">›</span>Программы</div></div>
-
-<section class="section content">
-  <div class="container">
-    <div class="content__split">
-      <div class="prose">
-        <div class="sec-head__kicker">Software</div>
-        <h3>Программное обеспечение</h3>
-        <p>Фирменные приложения ИРВИС для настройки приборов, считывания архивов измерений и формирования отчётов. ПО работает по интерфейсам RS-232 / RS-485 и поддерживает протокол Modbus RTU.</p>
-        <p>Все программы бесплатны для владельцев оборудования ИРВИС. Перед установкой убедитесь, что версия ПО совместима с прошивкой вашего прибора.</p>
-        <a href="#soft" class="btn btn--primary">Перейти к загрузкам</a>
-      </div>
-      <div class="content__img"><img src="img/pipes.svg" alt="Настройка расходомера газа"></div>
-    </div>
+<section class="section" style="padding:80px 0; min-height:400px; display:grid; place-items:center;">
+  <div class="container" style="text-align:center;">
+    <h1 class="sec-head__title">PAGE_TITLE</h1>
+    <p class="sec-head__kicker" style="margin-top:20px;">Страница находится в разработке</p>
+    <p style="color:var(--text-gray); margin-top:20px;">Возвращайтесь позже для получения полной информации.</p>
+    <a href="index.html" class="btn btn--primary" style="margin-top:30px;">Вернуться на главную</a>
   </div>
 </section>
-
-<section class="section" id="soft" style="background:var(--gray-2);">
-  <div class="container">
-    <div class="sec-head"><div class="sec-head__kicker">Скачать</div><h2 class="sec-head__title">Доступное ПО</h2></div>
-    <div class="doclist">
-      <div class="doc"><div class="doc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><div class="doc__meta"><div class="doc__name">IRVIS Config — конфигуратор приборов</div><div class="doc__sub">Windows · v3.4 · 24 МБ</div></div><a href="#" class="doc__dl">Скачать</a></div>
-      <div class="doc"><div class="doc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><div class="doc__meta"><div class="doc__name">IRVIS Archive — считывание архивов</div><div class="doc__sub">Windows · v2.1 · 18 МБ</div></div><a href="#" class="doc__dl">Скачать</a></div>
-      <div class="doc"><div class="doc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><div class="doc__meta"><div class="doc__name">Драйвер USB-RS485</div><div class="doc__sub">Windows · v1.0 · 3 МБ</div></div><a href="#" class="doc__dl">Скачать</a></div>
-      <div class="doc"><div class="doc__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><div class="doc__meta"><div class="doc__name">Протокол обмена Modbus RTU (описание)</div><div class="doc__sub">PDF · 0,9 МБ</div></div><a href="#" class="doc__dl">Скачать</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="section--tight ctastrip">
-  <div class="container">
-    <div><h2>Нужна помощь с настройкой?</h2><p>Инженеры ИРВИС помогут подключить и сконфигурировать прибор.</p></div>
-    <a href="#contacts" class="btn btn--primary">Связаться</a>
-  </div>
-</section>
-
 <footer class="footer" id="contacts">
   <div class="container">
     <div class="footer__grid">
-      <div><div class="footer__logo"><span class="logo-mark">И</span>ИРВИС</div><p style="font-size:14px;">Производство приборов учёта газа, трубопроводной арматуры и насосного оборудования.</p></div>
-      <div><h4>Продукция</h4><ul><li><a href="products.html">Расходомеры газа</a></li><li><a href="products.html">Трубопроводная арматура</a></li><li><a href="products.html">Насосное оборудование</a></li><li><a href="products.html">Комплексы учёта</a></li></ul></div>
-      <div><h4>Разделы</h4><ul><li><a href="instruction.html">Инструкция</a></li><li><a href="programs.html">Программы</a></li><li><a href="repair.html">Ремонт приборов</a></li><li><a href="products.html">Каталог</a></li></ul></div>
-      <div class="footer__contacts"><h4>Контакты</h4><p><span class="ic">✆</span> +7 (800) 555-00-11</p><p><span class="ic">✉</span> info@irvis.ru</p><p><span class="ic">⚲</span> г. Казань, ул. Промышленная, 12</p><p><span class="ic">◷</span> Пн–Пт: 8:00–18:00</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
+      <div><div class="footer__logo"><span class="logo-mark">И</span>ИРВИС</div><p>Производство приборов учёта газа.</p></div>
+      <div><h4>Продукция</h4><ul><li><a href="products.html">Расходомеры газа</a></li><li><a href="products.html">Насосное оборудование</a></li></ul></div>
+      <div><h4>Разделы</h4><ul><li><a href="instruction.html">Инструкция</a></li><li><a href="programs.html">Программы</a></li><li><a href="repair.html">Ремонт</a></li></ul></div>
+      <div class="footer__contacts"><h4>Контакты</h4><p>✆ +7 (800) 555-00-11</p><div class="footer__map"><div class="mapstub">Карта проезда</div></div></div>
     </div>
-    <div class="footer__bar">© 2026 ИРВИС. Все права защищены. Демо-сайт.</div>
+    <div class="footer__bar">© 2026 ИРВИС. Все права защищены.</div>
   </div>
 </footer>
-
 <script src="js/main.js"></script>
 </body>
 </html>
